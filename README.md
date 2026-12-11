@@ -152,7 +152,7 @@ otpauth://totp/Example:user@example.com?secret=JBSWY3DPEHPK3PXP&issuer=Example&a
 ## 目录结构
 
 ```
-lsposed-otp-export/
+.
 ├── AndroidManifest.xml
 ├── assets/xposed_init
 ├── res/values/strings.xml

@@ -6,8 +6,8 @@
 /SecureSignIn.apk
 
 # Build intermediates and signing key
-/lsposed-otp-export/build/
-/lsposed-otp-export/keystore.jks
+/build/
+/keystore.jks
 
 # Misc
 .DS_Store
