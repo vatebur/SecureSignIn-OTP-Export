@@ -5,6 +5,7 @@
 - 目标应用版本（已分析）：`1.3.1`（versionCode 178）
 - 模块包名：`io.github.otpexport.securesignin`
 - 构建产物：`SecureSignIn-OTP-Export.apk`
+- **已验证环境**：OnePlus（ColorOS 17）+ Magisk 30.7 + LSPosed v2.2.1 (7912)，实测导出可用
 
 > ⚠️ 导出文件包含 OTP 密钥**明文**。导入到其他应用后请立即删除导出文件。
 
