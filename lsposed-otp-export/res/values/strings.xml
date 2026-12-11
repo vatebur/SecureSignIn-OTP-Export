@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SecureSignIn OTP 导出</string>
+    <string name="module_description">从 Synology Secure SignIn 中导出 OTP(TOTP/HOTP) 密钥，生成 JSON、Aegis 备份和 otpauth:// URI。</string>
+
+    <string-array name="xposed_scope">
+        <item>com.synology.securesignin</item>
+    </string-array>
+</resources>

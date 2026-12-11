@@ -1,0 +1,17 @@
+# Decompiled / analysis artifacts (large, regenerable)
+/_apk/
+/_jadx/
+
+# Original vendor APK (not ours to redistribute)
+/SecureSignIn.apk
+
+# Build intermediates and signing key
+/lsposed-otp-export/build/
+/lsposed-otp-export/keystore.jks
+
+# Misc
+.DS_Store
+*.swp
+
+# apksigner v4 side files
+*.idsig
